@@ -1,0 +1,54 @@
+{
+  "words": {
+    "a": {
+      "correct": 0,
+      "incorrect": 1,
+      "last_seen": "2025-09-14T19:17:31.667441"
+    },
+    "entre": {
+      "correct": 1,
+      "incorrect": 0,
+      "last_seen": "2025-09-14T19:18:01.382600"
+    },
+    "ha": {
+      "correct": 0,
+      "incorrect": 1,
+      "last_seen": "2025-09-14T19:20:07.852605"
+    },
+    "sí": {
+      "correct": 0,
+      "incorrect": 1,
+      "last_seen": "2025-09-14T19:20:13.712839"
+    },
+    "en": {
+      "correct": 0,
+      "incorrect": 1,
+      "last_seen": "2025-09-14T19:24:21.720435"
+    },
+    "al": {
+      "correct": 1,
+      "incorrect": 0,
+      "last_seen": "2025-09-14T19:24:29.351124"
+    },
+    "por": {
+      "correct": 0,
+      "incorrect": 1,
+      "last_seen": "2025-09-14T19:24:41.887964"
+    },
+    "un": {
+      "correct": 1,
+      "incorrect": 0,
+      "last_seen": "2025-09-14T19:37:45.565659"
+    },
+    "o": {
+      "correct": 1,
+      "incorrect": 0,
+      "last_seen": "2025-09-14T19:37:52.302084"
+    },
+    "ya": {
+      "correct": 0,
+      "incorrect": 1,
+      "last_seen": "2025-09-14T19:38:01.004106"
+    }
+  }
+}

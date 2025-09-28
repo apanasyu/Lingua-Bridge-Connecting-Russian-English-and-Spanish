@@ -1,0 +1,38 @@
+{
+  "title": "Lingua Bridge: Español",
+  "stage": "Stage",
+  "review_mode": "Review mode",
+  "ui_language": "UI Language",
+  "english": "English",
+  "russian": "Russian",
+  "progress": "Progress",
+  "words_in_stage": "Words in stage",
+  "completed": "Completed",
+  "games": "Games",
+  "flash_match": "Flash Match",
+  "pronounce_it": "Pronounce It",
+  "word_builder": "Word Builder",
+  "quick_choice": "Quick Choice",
+  "sentence_puzzle": "Sentence Puzzle"
+  ,
+  "flash_match_tagline": "Pick the correct English+Russian pair",
+  "flash_match_howto_title": "How to Play",
+  "flash_match_howto": "Goal: choose the single option that shows the correct English and Russian translations together.\n\n- You’ll see a Spanish word at the top (plus pronunciation).\n- Below are 4 options; each option shows EN | RU for a word.\n- Pick the correct combined pair and click 'Check'.\n- Click 'Next word' to continue.\n- Results update progress and drive review spacing.\n\nTip: Use pronunciation hints when unsure."
+  ,
+  "flash_match_check": "Check",
+  "flash_match_next": "Next word"
+  ,
+  "learn_tab": "Learn",
+  "learn_title": "Learn: Stage Words",
+  "learn_desc": "Explore words with pronunciation and simple examples.",
+  "learn_example_col": "Example",
+  "learn_audio_col": "Audio",
+  "learn_play": "Play",
+  "learn_audio_missing": "No audio",
+  "learn_audio_error": "Audio error"
+  ,
+  "learn_generate_audio": "Generate audio for this stage",
+  "learn_audio_summary": "Audio summary:"
+  ,
+  "learn_audio_refresh": "Refresh audio"
+}

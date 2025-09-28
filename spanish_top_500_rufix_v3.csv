@@ -1,0 +1,444 @@
+﻿Rank,Spanish,Pronunciation,English,RussianPronunciation,RussianTranslation
+1,de,de,of/from,де,из/от
+2,la,la,the (fem),ла,её (прям. доп.)
+3,que,ke,that/which,ке,что/который
+4,el,el,the (masc),ел,"(опред. артикль, м.р.)"
+5,en,en,in/on,ен,в/на
+6,y,y,and,и,и
+7,a,a,to/at,а,к/в
+8,los,los,the (pl masc),лос,"(опред. артикль, мн.ч. м.р.)"
+9,se,se,self/REFL,се,себе/себя
+10,del,del,of the,дел,из/от (с артиклем)
+11,las,las,the (pl fem),лас,"(опред. артикль, мн.ч. ж.р.)"
+12,un,un,a/an (masc),ун,"(неопред. артикль, м.р.)"
+13,por,por,by/through/for,пор,по/из-за/через
+14,con,con,with,кон,с
+15,no,no,no/not,но,нет
+16,una,una,a/an (fem),уна,"(неопред. артикль, ж.р.)"
+17,su,su,his/her/your/their,су,его/её/их/Ваш
+18,para,para,for/in order to,пара,для/чтобы
+19,es,es,is,ес,и (перед i-)
+20,al,al,to the,ал,к/в (с артиклем)
+21,lo,lo,it (neuter)/him (DO),ло,его/это (прям. доп.)
+22,como,como,like/as,комо,как/как будто
+23,más,mas,more,мас,больше
+24,pero,pero,but,перо,но
+25,sus,sus,his/her/your/their (pl),сус,его/её/их/Ваши
+26,le,le,to him/her/you,ле,ему/ей/вам (вежл.)
+27,ya,ya,already/now,йа,уже/уже теперь
+28,o,o,or,о,или
+29,fue,fue,was/went,фуе,был/была; пошёл/поехал
+30,ha,a,has,а,имеет (вспом. гл.)
+31,sí,si,yes,си,да
+32,porque,porke,because,порке,потому что
+33,esta,esta,this (fem),еста,эта
+34,son,son,are,сон,(они) есть
+35,entre,entre,between/among,ентре,между
+36,cuando,cuando,when,куандо,когда
+37,muy,muy,very,муи,очень
+38,sin,sin,without,син,без
+39,sobre,sobre,on/about,собре,на/о
+40,también,tambien,also,тамбиен,также
+41,me,me,me,ме,мне/меня
+42,hasta,asta,until/even,аста,до
+43,hay,ay,there is/are,аи,имеется/есть
+44,donde,donde,where,донде,где
+45,quien,kien,who,киен,кто
+46,desde,desde,since/from,десде,с/от
+47,todo,todo,everything/all,тодо,всё/весь
+48,nos,nos,us,нос,нам/нас
+49,durante,durante,during,дуранте,во время
+50,todos,todos,all (pl),тодос,все/весь (мн.)
+51,uno,uno,one,уно,один
+52,les,les,to them/you (pl),лес,им/вам (мн.)
+53,ni,ni,neither/nor,ни,ни
+54,contra,contra,against,контра,против
+55,otros,otros,other (pl masc),отрос,другой
+56,ese,ese,that (masc),есе,тот
+57,eso,eso,that (neuter),есо,то
+58,ante,ante,before,анте,перед
+59,ellos,eyos,they (masc),ейос,они (м./смеш.)
+60,e,e,and (before i-),е,и (перед i-)
+61,esto,esto,this (neuter),есто,это
+62,mi,mi,my,ми,мой
+63,antes,antes,before (time),антес,до/раньше
+64,algunos,algunos,some (masc pl),алгунос,некоторые (м.)
+65,qué,ke,what,ке,что
+66,unos,unos,some (masc pl),унос,"(неопр. арт., мн.ч. м.р.)"
+67,yo,yo,I,йо,я
+68,otro,otro,another/other (masc),отро,другой
+69,otras,otras,other (fem pl),отрас,другие (ж.)
+70,otra,otra,another (fem),отра,другая
+71,él,el,he,ел,он
+72,tanto,tanto,so much/so many,танто,столько/так много
+73,esa,esa,that (fem),еса,та
+74,estos,estos,these (masc pl),естос,эти (м.)
+75,mucho,muco,much/a lot,мучо,много/очень
+76,quienes,kienes,who (pl),киенес,которые (о людях)
+77,nada,nada,nothing,нада,ничего
+78,muchos,mucos,many (masc pl),мучос,многие/много (м.)
+79,cual,cual,which/which one,куал,который
+80,poco,poco,little/few,поко,мало/немного
+81,ella,eya,she,ейа,она
+82,estar,estar,to be (state),естар,быть (состояние/место)
+83,estas,estas,these (fem pl),естас,эти (ж.)
+84,algunas,algunas,some (fem pl),алгунас,некоторые (ж.)
+85,algo,algo,something,алго,что‑то
+86,nosotros,nosotros,we (masc/mixed),носотрос,мы (м./смеш.)
+87,ti,ti,you (obj),ти,тебя/тебе
+88,tú,tu,you (inf),ту,ты
+89,te,te,you (obj/reflexive),те,тебе/тебя
+90,tu,tu,your (inf),ту,твой
+91,ellas,eyas,they (fem),ейас,они (ж.)
+92,nosotras,nosotras,we (fem),носотрас,мы (ж.)
+93,vosotros,bosotros,you (pl inf masc),восотрос,"вы (мн., разг.)"
+94,vosotras,bosotras,you (pl inf fem),восотрас,"вы (мн., разг., ж.)"
+95,os,os,you (pl obj inf),ос,вам/вас
+96,nuestro,nuestro,our (masc sg),нуестро,наш
+97,nuestra,nuestra,our (fem sg),нуестра,наша
+98,nuestros,nuestros,our (masc pl),нуестрос,наши (м.)
+99,nuestras,nuestras,our (fem pl),нуестрас,наши (ж.)
+100,vuestro,buestro,your (pl inf masc sg),вуестро,ваш (мн. разг.)
+101,vuestra,buestra,your (pl inf fem sg),вуестра,ваша (мн. разг.)
+102,vuestros,buestros,your (pl inf masc pl),вуестрос,"ваши (мн. разг., м.)"
+103,vuestras,buestras,your (pl inf fem pl),вуестрас,"ваши (мн. разг., ж.)"
+104,esas,esas,those (fem pl),есас,те (ж.)
+105,esos,esos,those (masc pl),есос,те (м.)
+106,aquí,aki,here,аки,здесь
+107,ahí,ai,there (near),аи,там (близко)
+108,allí,ayi,there (far),айи,там (далеко)
+109,allá,aya,over there,айа,вон там
+110,hoy,oy,today,ои,сегодня
+111,mañana,manyana,tomorrow/morning,маньана,утро/завтра
+112,ahora,aora,now,аора,сейчас
+113,siempre,siempre,always,сиемпре,всегда
+114,nunca,nunca,never,нунка,никогда
+115,tal,tal,such,тал,такой
+116,cada,cada,each/every,када,каждый
+117,aunque,aunke,although,аунке,хотя
+118,mientras,mientras,while,миентрас,пока/в то время как
+119,luego,luego,later/then,луего,потом/затем
+120,ser,ser,to be (essential),сер,быть (постоянное)
+121,tener,tener,to have,тенер,иметь
+122,hacer,aser,to do/make,асер,делать/сделать
+123,poder,poder,to be able/can,подер,мочь
+124,decir,desir,to say/tell,десир,сказать/говорить
+125,ir,ir,to go,ир,идти/ехать
+126,ver,ber,to see,вер,видеть
+127,dar,dar,to give,дар,давать
+128,saber,saber,to know (facts),сабер,знать (факт)
+129,querer,kerer,to want/love,керер,хотеть/любить
+130,llegar,yegar,to arrive,йегар,прибыть
+131,pasar,pasar,to pass/happen,пасар,проходить/случаться
+132,deber,deber,to must/should/owe,дебер,должен/следует
+133,poner,poner,to put/place,понер,класть/ставить
+134,parecer,pareser,to seem,паресер,казаться
+135,quedar,kedar,to stay/remain,кедар,оставаться/остановиться
+136,creer,creer,to believe,креер,верить/полагать
+137,hablar,ablar,to speak,аблар,говорить
+138,llevar,yebar,to carry/take/wear,йевар,нести/носить/везти
+139,dejar,dekhar,to leave/let,дехар,оставлять/позволять
+140,seguir,sekhir,to follow/continue,сегир,следовать/продолжать
+141,encontrar,encontrar,to find,енконтрар,находить
+142,llamar,yamar,to call,йамар,звать/звонить
+143,venir,benir,to come,венир,приходить/приезжать
+144,pensar,pensar,to think,пенсар,думать
+145,salir,salir,to leave/go out,салир,выходить/уходить
+146,volver,bolber,to return,волвер,возвращаться
+147,tomar,tomar,to take/drink,томар,брать/пить
+148,conocer,conoser,to know (someone),коносер,знать/быть знакомым
+149,vivir,bibir,to live,вивир,жить
+150,sentir,sentir,to feel,сентир,чувствовать
+151,tratar,tratar,to try/treat,тратар,пытаться/обращаться
+152,mirar,mirar,to look/watch,мирар,смотреть
+153,contar,contar,to count/tell,контар,считать/рассказывать
+154,empezar,empesar,to begin,емпесар,начинать
+155,esperar,esperar,to wait/hope/expect,есперар,ждать/надеяться
+156,buscar,buscar,to look for,бускар,искать
+157,existir,eksistir,to exist,ексистир,существовать
+158,entrar,entrar,to enter,ентрар,входить
+159,trabajar,trabakhar,to work,трабахар,работать
+160,escribir,escribir,to write,ескрибир,писать
+161,perder,perder,to lose,пердер,терять/проигрывать
+162,producir,produsir,to produce,продусир,производить
+163,ocurrir,ocurir,to occur,окуррир,происходить
+164,entender,entender,to understand,ентендер,понимать
+165,pedir,pedir,to ask for/request,педир,просить/заказывать
+166,recibir,resibir,to receive,ресибир,получать
+167,recordar,recordar,to remember,рекордар,помнить/вспоминать
+168,terminar,terminar,to finish/end,терминар,заканчивать
+169,permitir,permitir,to allow/permit,пермитир,разрешать
+170,aparecer,apareser,to appear,апаресер,появляться
+171,conseguir,consekhir,to get/obtain,консегир,получать/доставать
+172,comenzar,comensar,to begin,коменсар,начинать
+173,servir,serbir,to serve,сервир,служить/подавать
+174,sacar,sacar,to take out,сакар,доставать/вынимать
+175,necesitar,nesesitar,to need,несеситар,нуждаться/нужно
+176,mantener,mantener,to maintain/keep,мантенер,поддерживать/сохранять
+177,resultar,resultar,to turn out,ресултар,оказываться
+178,leer,leer,to read,леер,читать
+179,caer,caer,to fall,каер,падать
+180,cambiar,cambiar,to change,камбиар,менять/изменяться
+181,presentar,presentar,to present/introduce,пресентар,представлять
+182,crear,crear,to create,креар,создавать
+183,abrir,abrir,to open,абрир,открывать
+184,considerar,considerar,to consider,консидерар,рассматривать/считать
+185,oír,oir,to hear,оир,слышать
+186,acabar,acabar,to finish/end up,акабар,заканчивать/оканчиваться
+187,convertir,conbertir,to convert/turn into,конвертир,превращать/обращать
+188,ganar,ganar,to win/earn,ганар,выигрывать/зарабатывать
+189,formar,formar,to form/make up,формар,формировать/составлять
+190,traer,traer,to bring,траер,приносить/привозить
+191,partir,partir,to depart/split,партир,уезжать/делить
+192,morir,morir,to die,морир,умирать
+193,aceptar,aseptar,to accept,асептар,принимать
+194,realizar,realisar,to carry out/perform,реалисар,осуществлять/выполнять
+195,suponer,suponer,to suppose,супонер,предполагать
+196,comprender,comprender,to understand,компрендер,понимать
+197,lograr,lograr,to achieve/manage,лограр,добиваться/смочь
+198,explicar,eksplicar,to explain,експликар,объяснять
+199,preguntar,preguntar,to ask (question),прегунтар,спрашивать
+200,tocar,tocar,to touch/play (instrument),токар,трогать/играть (на инструменте)
+201,reconocer,reconoser,to recognize,реконосер,узнавать/признавать
+202,estudiar,estudiar,to study,естудиар,изучать/учиться
+203,alcanzar,alcansar,to reach/achieve,алкансар,достигать
+204,nacer,naser,to be born,насер,родиться
+205,dirigir,dirikhir,to direct/lead,дирихир,руководить/направлять
+206,correr,corer,to run,коррер,бежать/бегать
+207,utilizar,utilisar,to use,утилисар,использовать
+208,pagar,pagar,to pay,пагар,платить
+209,ayudar,ayudar,to help,айудар,помогать
+210,gustar,gustar,to like/be pleasing,густар,нравиться
+211,jugar,khugar,to play (game),хугар,играть (в игры)
+212,caminar,caminar,to walk,каминар,идти пешком
+213,viajar,biakhar,to travel,виахар,путешествовать
+214,tiempo,tiempo,time/weather,тиемпо,время/погода
+215,año,anyo,year,аньо,год
+216,día,dia,day,диа,день
+217,cosa,cosa,thing,коса,вещь
+218,hombre,ombre,man,омбре,мужчина
+219,mujer,mukher,woman,мухер,женщина
+220,vida,bida,life,вида,жизнь
+221,mano,mano,hand,мано,рука
+222,parte,parte,part,парте,часть
+223,niño,ninyo,child/boy,ниньо,ребёнок (мальчик)
+224,niña,ninya,child/girl,ниньа,ребёнок (девочка)
+225,ojo,okho,eye,охо,глаз
+226,persona,persona,person,персона,человек
+227,semana,semana,week,семана,неделя
+228,mes,mes,month,мес,месяц
+229,momento,momento,moment,моменто,момент
+230,lugar,lugar,place,лугар,место
+231,trabajo,trabakho,work/job,трабахо,работа/должность
+232,forma,forma,form/shape/way,форма,форма/способ
+233,caso,caso,case,касо,случай/дело
+234,mundo,mundo,world,мундо,мир
+235,familia,familia,family,фамилиа,семья
+236,casa,casa,house/home,каса,дом/жилище
+237,coche,cose,car,коче,машина/авто
+238,país,pais,country,паис,страна
+239,hora,ora,hour/time,ора,час/время
+240,padre,padre,father,падре,отец
+241,madre,madre,mother,мадре,мать
+242,amigo,amigo,friend (m),амиго,друг
+243,amiga,amiga,friend (f),амига,подруга
+244,historia,istoria,history/story,историа,история/рассказ
+245,hecho,eco,fact/deed,ечо,факт/дело
+246,problema,problema,problem,проблема,проблема
+247,ciudad,siudad,city,сиудад,город
+248,agua,agua,water,агуа,вода
+249,pan,pan,bread,пан,хлеб
+250,leche,lese,milk,лече,молоко
+251,dinero,dinero,money,динеро,деньги
+252,palabra,palabra,word,палабра,слово
+253,cabeza,cabesa,head,кабеса,голова
+254,cuerpo,cuerpo,body,куерпо,тело
+255,hijo,ikho,son,ихо,сын
+256,hija,ikha,daughter,иха,дочь
+257,hermano,ermano,brother,ермано,брат
+258,hermana,ermana,sister,ермана,сестра
+259,camino,camino,road/way,камино,дорога/путь
+260,idea,idea,idea,идеа,идея
+261,realidad,realidad,reality,реалидад,реальность
+262,sentido,sentido,sense/meaning,сентидо,смысл/чувство
+263,razón,rason,reason,расон,причина/разум
+264,pie,pie,foot,пие,нога (ступня)
+265,tarde,tarde,afternoon/late,тарде,днём/поздно
+266,noche,nose,night,ноче,ночь
+267,gente,khente,people,хенте,люди
+268,empresa,empresa,company,емпреса,компания/фирма
+269,escuela,escuela,school,ескуела,школа
+270,universidad,unibersidad,university,универсидад,университет
+271,maestro,maestro,teacher (m),маестро,учитель
+272,maestra,maestra,teacher (f),маестра,учительница
+273,estudiante,estudiante,student,естудианте,студент/ученик
+274,lengua,lengua,language/tongue,ленгуа,язык
+275,libro,libro,book,либро,книга
+276,carta,carta,letter,карта,письмо/карта (контекстно)
+277,teléfono,telefono,telephone,телефоно,телефон
+278,computadora,computadora,computer,компутадора,компьютер
+279,ventana,bentana,window,вентана,окно
+280,puerta,puerta,door,пуерта,дверь
+281,mesa,mesa,table,меса,стол
+282,silla,siya,chair,сийа,стул
+283,cama,cama,bed,кама,кровать
+284,calle,caye,street,кайе,улица
+285,tienda,tienda,store,тиенда,магазин
+286,mercado,mercado,market,меркадо,рынок
+287,precio,presio,price,пресио,цена
+288,trabajador,trabakhador,worker,трабахадор,рабочий/трудяга
+289,jefe,khefe,boss,хефе,шеф/начальник
+290,equipo,ekipo,team/equipment,екипо,команда/оборудование
+291,juego,khuego,game,хуего,игра
+292,música,musica,music,мусика,музыка
+293,película,pelicula,movie,пеликула,фильм
+294,arte,arte,art,арте,искусство
+295,ciencia,siensia,science,сиенсиа,наука
+296,policía,polisia,police,полисиа,полиция/полицейский
+297,medicina,medisina,medicine,медисина,медицина
+298,hospital,ospital,hospital,оспитал,больница
+299,doctor,doctor,doctor,доктор,врач/доктор
+300,paciente,pasiente,patient,пасиенте,пациент
+301,autobús,autobus,bus,аутобус,автобус
+302,tren,tren,train,трен,поезд
+303,avión,abion,plane,авион,самолёт
+304,aeropuerto,aeropuerto,airport,аеропуерто,аэропорт
+305,hotel,otel,hotel,отел,отель
+306,restaurante,restaurante,restaurant,рестауранте,ресторан
+307,plato,plato,plate/dish,плато,тарелка/блюдо
+308,comida,comida,food/meal,комида,еда/обед
+309,desayuno,desayuno,breakfast,десайуно,завтрак
+310,almuerzo,almuerso,lunch,алмуерсо,ланч/обед
+311,cena,sena,dinner,сена,ужин
+312,fruta,fruta,fruit,фрута,фрукт
+313,verdura,berdura,vegetable,вердура,овощ
+314,carne,carne,meat,карне,мясо
+315,pescado,pescado,fish,пескадо,рыба
+316,huevo,uebo,egg,уево,яйцо
+317,azúcar,asucar,sugar,асукар,сахар
+318,sal,sal,salt,сал,соль
+319,aceite,aseite,oil,асеите,масло (раст.)
+320,café,cafe,coffee,кафе,кофе
+321,té,te,tea,те,чай
+322,grande,grande,big,гранде,большой
+323,pequeño,pekenyo,small,пекеньо,маленький
+324,bueno,bueno,good,буено,хороший
+325,malo,malo,bad,мало,плохой
+326,mejor,mekhor,better/best,мехор,лучший/лучше
+327,peor,peor,worse/worst,пеор,хуже/худший
+328,nuevo,nuebo,new,нуево,новый
+329,viejo,biekho,old,виехо,старый
+330,primero,primero,first,примеро,первый
+331,último,ultimo,last,ултимо,последний
+332,largo,largo,long,ларго,длинный
+333,corto,corto,short,корто,короткий
+334,alto,alto,tall/high,алто,высокий
+335,bajo,bakho,short/low,бахо,низкий/невысокий
+336,fácil,fasil,easy,фасил,лёгкий
+337,difícil,difisil,difficult,дифисил,трудный
+338,rápido,rapido,fast,рапидо,быстрый
+339,lento,lento,slow,ленто,медленный
+340,caliente,caliente,hot,калиенте,горячий
+341,frío,frio,cold,фрио,холодный
+342,feliz,felis,happy,фелис,счастливый
+343,triste,triste,sad,тристе,грустный
+344,bonito,bonito,pretty,бонито,красивый/милый
+345,hermoso,ermoso,beautiful,ермосо,прекрасный/красивый
+346,feo,feo,ugly,фео,некрасивый
+347,joven,khoben,young,ховен,молодой
+348,mayor,mayor,older/main,майор,старший/больший
+349,menor,menor,younger/lesser,менор,младший/меньший
+350,mismo,mismo,same,мисмо,тот же/самый
+351,simple,simple,simple,симпле,простой
+352,importante,importante,important,импортанте,важный
+353,posible,posible,possible,посибле,возможный
+354,real,real,real,реал,реальный/настоящий
+355,temprano,temprano,early,темпрано,ранний/рано
+356,listo,listo,ready/smart,листо,готовый/смышлёный
+357,cansado,cansado,tired,кансадо,уставший
+358,enfermo,enfermo,sick,енфермо,больной
+359,tranquilo,trankilo,calm,транкило,спокойный
+360,libre,libre,free,либре,свободный
+361,ocupado,ocupado,busy,окупадо,занятой
+362,afuera,afuera,outside,афуера,снаружи
+363,adentro,adentro,inside,адентро,внутри
+364,arriba,ariba,upstairs/above,арриба,наверху
+365,abajo,abakho,down/below,абахо,внизу
+366,cerca,serca,near,серка,рядом
+367,lejos,lekhos,far,лехос,далеко
+368,pronto,pronto,soon,пронто,скоро
+369,ayer,ayer,yesterday,айер,вчера
+370,a veces,a beses,sometimes,а весес,иногда
+371,quizás,kisas,perhaps,кисас,возможно
+372,tal vez,tal bes,maybe,тал вес,может быть
+373,todavía,todabia,still/yet,тодавиа,ещё/пока
+374,después,despues,after,деспуес,после/потом
+375,entonces,entonses,then/so,ентонсес,тогда/значит
+376,tampoco,tampoco,neither/either (neg),тампоко,тоже не/и не
+377,además,ademas,in addition,адемас,кроме того
+378,solo,solo,only/alone,соло,только/один
+379,solamente,solamente,only,соламенте,только
+380,casi,casi,almost,каси,почти
+381,menos,menos,less,менос,меньше
+382,bien,bien,well,биен,хорошо
+383,mal,mal,badly,мал,плохо
+384,si,si,if,си,если
+385,hacia,asia,toward,асиа,к/по направлению к
+386,según,segun,according to,сегун,согласно
+387,lluvia,yubia,rain,йувиа,дождь
+388,sol,sol,sun,сол,солнце
+389,viento,biento,wind,виенто,ветер
+390,mar,mar,sea,мар,море
+391,montaña,montanya,mountain,монтаньа,гора
+392,río,rio,river,рио,река
+393,bosque,boske,forest,боске,лес
+394,playa,playa,beach,плайа,пляж
+395,isla,isla,island,исла,остров
+396,campo,campo,countryside/field,кампо,поле/сельская местность
+397,oficina,ofisina,office,офисина,офис
+398,reunión,reunion,meeting,реунион,встреча/совещание
+399,proyecto,proyecto,project,пройекто,проект
+400,plan,plan,plan,план,план
+401,meta,meta,goal,мета,цель
+402,tarea,tarea,task,тареа,задание/дом. работа
+403,pregunta,pregunta,question,прегунта,вопрос
+404,respuesta,respuesta,answer,респуеста,ответ
+405,mensaje,mensakhe,message,менсахе,сообщение
+406,correo,coreo,mail,коррео,почта/письмо
+407,cuenta,cuenta,bill/account,куента,счёт/аккаунт
+408,compra,compra,purchase,компра,покупка
+409,venta,benta,sale,вента,продажа
+410,cliente,cliente,customer/client,клиенте,клиент
+411,clase,clase,class,класе,урок/класс
+412,lección,lecsion,lesson,лексион,урок
+413,examen,eksamen,exam/test,ексамен,экзамен/тест
+414,nota,nota,grade/note,нота,оценка/заметка
+415,papel,papel,paper,папел,бумага/роль
+416,bolígrafo,boligrafo,pen,болиграфо,ручка
+417,lápiz,lapis,pencil,лапис,карандаш
+418,cuaderno,cuaderno,notebook,куадерно,тетрадь
+419,mochila,mosila,backpack,мочила,рюкзак
+420,zapato,sapato,shoe,сапато,туфля/обувь
+421,ropa,ropa,clothes,ропа,одежда
+422,camisa,camisa,shirt,камиса,рубашка
+423,pantalón,pantalon,pants,панталон,штаны/брюки
+424,abrigo,abrigo,coat,абриго,пальто
+425,sombrero,sombrero,hat,сомбреро,шляпа
+426,reloj,relokh,watch/clock,релох,часы
+427,banco,banco,bank/bench,банко,банк/скамейка
+428,tarjeta,tarkheta,card,тархета,карта
+429,efectivo,efectibo,cash,ефективо,наличные
+430,barato,barato,cheap,барато,дешёвый
+431,caro,caro,expensive,каро,дорогой
+432,izquierda,iskierda,left,искиерда,лево/левая сторона
+433,derecha,dereca,right,дереча,право/правая сторона
+434,recto,recto,straight,ректо,прямо
+435,esquina,eskina,corner,ескина,угол (улицы)
+436,cruzar,crusar,to cross,крусар,пересекать/переходить
+437,parar,parar,to stop,парар,останавливаться/останавливать
+438,girar,khirar,to turn,хирар,повернуть/крутить
+439,encender,ensender,to turn on/light,енсендер,включать/зажигать
+440,apagar,apagar,to turn off,апагар,выключать/гасить
+441,subir,subir,to go up/upload,субир,подниматься/загружать
+442,bajar,bakhar,to go down/download,бахар,спускаться/скачивать
+443,cerrar,serar,to close,серрар,закрывать
